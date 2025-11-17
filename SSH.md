@@ -7,7 +7,7 @@ sudo apt install openssh-server
 
 ## sshd_config Konfigurazioa
 ### Autentificación
-Denegar la conexion SSH al usuario frontuser
+Denegar la conexion SSH al usuario frontuser.
 **`DenyUsers frontuser`**
 
 Prohibir el inicio de sesion al root
