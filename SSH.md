@@ -10,23 +10,23 @@ sudo apt install openssh-server
 Denegar la conexion SSH al usuario frontuser.<br>
 **`DenyUsers frontuser`**
 
-Prohibir el inicio de sesion al root
+Prohibir el inicio de sesion al root<br>
 **`PermitRootLogin no`**
 
-Un maximo de 2 sesiones al mismo tiempo
+Un maximo de 2 sesiones al mismo tiempo. <br>
 **`MaxSessions 2`**
 
-Permitir autentificacion por claves
+Permitir autentificacion por claves. <br>
 **`PubkeyAuthentication yes`**
 
-Ruta de la clave del SSH
+Ruta de la clave del SSH. <br>
 **`AuthorizedKeysFile ./ssh/autorized_keys .ssh/authorized_keys2`**
 
-Prohibir la autentificacion por contraseña
+Prohibir la autentificacion por contraseña. <br>
 **`PasswordAuthentication no`**
 
-Cortar conexion ssh tras 5 minutos de inactividad
+Cortar conexion ssh tras 5 minutos de inactividad. <br>
 **`ClientAliveInterval 300`**
 
-Si a los 5 minutos hay inactividad, la conexion se corta porque solo tiene una oportunidad
+Si a los 5 minutos hay inactividad, la conexion se corta porque solo tiene una oportunidad. <br>
 **`ClientAliveCountMax 1`**
