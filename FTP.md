@@ -13,27 +13,35 @@ frontuser
 
 ## sshd_config Konfigurazioa
 ### Autentificación
-Denegar la conexion SSH al usuario frontuser.<br>
+Esta directiva habilita la escucha en sockets IPv6. <br>
 **`listen_ipv6=YES`**
 
-Prohibir el inicio de sesion al root<br>
+Permite la conexion anonima. <br>
 **`anonymous_enable=YES`**
 
-Un maximo de 2 sesiones al mismo tiempo. <br>
+Permite el inicio de sesion de los usuarios locales. <br>
 **`local_enable=YES`**
 
-Permitir autentificacion por claves. <br>
+Permite que los usuarios locales produzcan cambios en los ficheros/carpetas. <br>
 **`write_enable=YES`**
 
-Ruta de la clave del SSH. <br>
+Prohibe que un usuario anonimo suba archivos pues podrian tener contenido malicioso. <br>
 **`anon_upload_enable=NO`**
 
-Prohibir la autentificacion por contraseña. <br>
+Permite que el usuario anonimo cree directorios pero otros no pueden. <br>
 **`anon_mkdir_write_enable=NO`** <br>
-**`anon_other_write_enable=NO`**
+**`anon_other_write_enable=NO`** <br>
 
-Cortar conexion ssh tras 5 minutos de inactividad. <br>
+Carpeta donde el usuario anonimo se conectara y estara encarcelado. <br>
 **`anon_root=/srv/ftp/public`**
 
-Si a los 5 minutos hay inactividad, la conexion se corta porque solo tiene una oportunidad. <br>
+Habilita el log del las subidas y descargas. <br>
 **`xferlog_enable=YES`**
+
+
+**`chroot_local_user=YES`**
+**`allow_writeable_chroot=YES`**
+
+**`rsa_cert_file=/etc/ssl/private/ftp/vsftpd.pem`**
+**`rsa_private_key_file=/etc/ssl/private/ftp/vsftpd.pem`**
+**`ssl_enable=YES`**
