@@ -5,33 +5,35 @@
 ## Comando para editar el fichero que prohibe el uso FTP a los usuarios.
 `sudo nano /etc/ftpusers`
 
-## Contenido del fichero _/etc/ftpusers_
+## Contenido del fichero /etc/ftpusers
+frontuser
 
-## _sshd_config_ konfiguratzeko komandoa
+## sshd_config konfiguratzeko komandoa
 `sudo nano /etc/vsftpd.conf`
 
-## `sshd_config` Konfigurazioa
+## sshd_config Konfigurazioa
 ### Autentificación
 Denegar la conexion SSH al usuario frontuser.<br>
-**`DenyUsers frontuser`**
+**`listen_ipv6=YES`**
 
 Prohibir el inicio de sesion al root<br>
-**`PermitRootLogin no`**
+**`anonymous_enable=YES`**
 
 Un maximo de 2 sesiones al mismo tiempo. <br>
-**`MaxSessions 2`**
+**`local_enable=YES`**
 
 Permitir autentificacion por claves. <br>
-**`PubkeyAuthentication yes`**
+**`write_enable=YES`**
 
 Ruta de la clave del SSH. <br>
-**`AuthorizedKeysFile ./ssh/autorized_keys .ssh/authorized_keys2`**
+**`anon_upload_enable=NO`**
 
 Prohibir la autentificacion por contraseña. <br>
-**`PasswordAuthentication no`**
+**`anon_mkdir_write_enable=NO`** <br>
+**`anon_other_write_enable=NO`**
 
 Cortar conexion ssh tras 5 minutos de inactividad. <br>
-**`ClientAliveInterval 300`**
+**`anon_root=/srv/ftp/public`**
 
 Si a los 5 minutos hay inactividad, la conexion se corta porque solo tiene una oportunidad. <br>
-**`ClientAliveCountMax 1`**
+**`xferlog_enable=YES`**
