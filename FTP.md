@@ -7,10 +7,10 @@
 
 ## Contenido del fichero _/etc/ftpusers_
 
-## sshd_config konfiguratzeko komandoa
+## _sshd_config_ konfiguratzeko komandoa
 `sudo nano /etc/vsftpd.conf`
 
-## sshd_config Konfigurazioa
+## `sshd_config` Konfigurazioa
 ### Autentificación
 Denegar la conexion SSH al usuario frontuser.<br>
 **`DenyUsers frontuser`**
