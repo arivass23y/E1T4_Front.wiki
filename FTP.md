@@ -5,7 +5,7 @@
 ## Comando para editar el fichero que prohibe el uso FTP a los usuarios.
 `sudo nano /etc/ftpusers`
 
-## Contenido del fichero **/etc/ftpusers**
+## Contenido del fichero _/etc/ftpusers_
 
 ## sshd_config konfiguratzeko komandoa
 `sudo nano /etc/vsftpd.conf`
