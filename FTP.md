@@ -13,7 +13,7 @@ frontuser
 ## sshd_config Konfigurazioa
 ### Autentificación
 Esta directiva habilita la escucha en IPv6. <br>
-**`listen_ipv6=YES`**
+`listen_ipv6=YES`
 
 Permite la conexion anonima. <br>
 **`anonymous_enable=YES`**
