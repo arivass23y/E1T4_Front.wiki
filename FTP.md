@@ -25,7 +25,7 @@ Permite que los usuarios locales produzcan cambios en los ficheros/carpetas. <br
 `write_enable=YES`
 
 Prohibe que un usuario anonimo suba archivos pues podrian tener contenido malicioso. <br>
-`anon_upload_enable=NO` <br>
+`anon_upload_enable=NO` <br><br>
 No permite que el anonimo cree o modifique directorios. <br>
 `anon_mkdir_write_enable=NO` <br>
 `anon_other_write_enable=NO` <br>
