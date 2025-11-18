@@ -50,7 +50,7 @@
         # Lehenengoz bilatuko dituzten fitxategiak.
         DirectoryIndex index.html index.php
 </VirtualHost>
-
+```
 ## Backend
 ### backend.conf konfigurazioa (Sare pribatua)
 ```
@@ -87,4 +87,4 @@
                 Beharrezkoa den IPa sartzeko ahal izateko
                 Require ip 192.168.202.136
         </Directory>
-</VirtualHost>
+</VirtualHost>```
