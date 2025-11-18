@@ -1,50 +1,50 @@
 ## FTP instalatu
 `sudo apt install vsftpd`
 
-## Comando para editar el fichero que prohibe el uso FTP a los usuarios.
+## Erabiltzaileek FTP erabiltzea debekatzen duen fitxategia editatzeko komandoa.
 `sudo nano /etc/ftpusers`
 
-## Contenido del fichero /etc/ftpusers
+## /etc/ftpusers fitxategiaren edukia
 frontuser
 
 ## sshd_config konfiguratzeko komandoa
 `sudo nano /etc/vsftpd.conf`
 
 ## sshd_config Konfigurazioa
-### Autentificación
-Esta directiva habilita la escucha en IPv6. <br>
+### Autentifikazioa
+Zuzentarau honek IPv6-n entzutea gaitzen du. <br>
 `listen_ipv6=YES`
 
-Permite la conexion anonima. <br>
+Konexio anonimoa ahalbidetzen du. <br>
 `anonymous_enable=YES`
 
-Permite el inicio de sesion de los usuarios locales. <br>
+Tokiko erabiltzaileei saioa hasteko aukera ematen die. <br>
 `local_enable=YES`
 
-Permite que los usuarios locales produzcan cambios en los ficheros/carpetas. <br>
+Tokiko erabiltzaileei fitxategietan/karpetetan aldaketak egiteko baimena ematen die. <br>
 `write_enable=YES`
 
-Prohibe que un usuario anonimo suba archivos pues podrian tener contenido malicioso. <br>
+Erabiltzaile anonimoei fitxategiak igotzea debekatzen die, eduki gaiztoa izan baitezakete. <br>
 `anon_upload_enable=NO` <br><br>
-No permite que el anonimo cree o modifique directorios. <br>
+Ez dio erabiltzaile anonimoari direktorioak sortu edo aldatzeko aukerarik ematen. <br>
 `anon_mkdir_write_enable=NO` <br>
 `anon_other_write_enable=NO` <br>
 
-Carpeta donde el usuario anonimo se conectara y estara encarcelado. <br>
+Erabiltzaile anonimoa konektatuko den eta kaiolatuta egongo den karpeta. <br>
 `anon_root=/srv/ftp/public`
 
-Habilita y guarda el log del las subidas y descargas. <br>
+Kargatze eta deskargen erregistroa gaitzen eta gordetzen du. <br>
 `xferlog_enable=YES`
 
-Encarcelar los usuarios locales en sus ramas para evitar problemas de seguridad. <br>
+Segurtasun arazoak saihesteko, tokiko erabiltzaileak beren sukurtsaletan blokeatzea. <br>
 `chroot_local_user=YES`
 
-Esta directiva permite escribir dentro del chroot. <br>
+Direktiba honek chroot-aren barruan idaztea ahalbidetzen du. <br>
 `allow_writeable_chroot=YES`
 
-Especifica el certificado y la clave privada para usar cifrado SSL/TLS en FTP. <br>
+Zehaztu ziurtagiria eta gako pribatua SSL/TLS enkriptatzea FTPn erabiltzeko. <br>
 `rsa_cert_file=/etc/ssl/private/ftp/vsftpd.pem` <br>
 `rsa_private_key_file=/etc/ssl/private/ftp/vsftpd.pem`
 
-Activa FTP seguro (FTPS). Con esto las contraseñas y datos viajan cifrados. <br>
+Gaitu FTP segurua (FTPS). Honek pasahitzak eta datuak enkriptatuta transmititzen direla ziurtatzen du. <br>
 `ssl_enable=YES`
