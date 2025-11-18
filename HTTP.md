@@ -38,9 +38,13 @@
                 # Indexes → muestra el listado de archivos si no hay index.html
                 # FollowSymLinks → permite seguir enlaces simbólicos dentro del directorio
                 Options Indexes FollowSymLinks
+
+                # Permite usar .htaccess dentro del proyecto
                 AllowOverride all
+                # Permite que cualquier cliente pueda acceder a este directorio
                 Require all granted
         </Directory>
 
+        # Lehenengoz bilatuko dituen fitxategiak
         DirectoryIndex index.html index.php
 </VirtualHost>
