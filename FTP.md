@@ -1,5 +1,5 @@
 ## FTP instalatu
-**`sudo apt install vsftpd`**
+`sudo apt install vsftpd`
 
 ## Comando para editar el fichero que prohibe el uso FTP a los usuarios.
 `sudo nano /etc/ftpusers`
