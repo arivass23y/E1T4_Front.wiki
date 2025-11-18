@@ -39,12 +39,12 @@
                 # FollowSymLinks: direktorio barruko esteka sinbolikoak jarraitzeko aukera ematen dizu.
                 Options Indexes FollowSymLinks
 
-                # Permite usar .htaccess dentro del proyecto
+                # Proiektuaren barruan .htaccess erabiltzea baimentzen du.
                 AllowOverride all
-                # Permite que cualquier cliente pueda acceder a este directorio
+                # Edozein bezerori direktorio honetara sartzeko aukera ematen dio.
                 Require all granted
         </Directory>
 
-        # Lehenengoz bilatuko dituen fitxategiak
+        # Lehenengoz bilatuko dituzten fitxategiak.
         DirectoryIndex index.html index.php
 </VirtualHost>
