@@ -84,7 +84,7 @@
 
                 # Proiektuaren barruan .htaccess erabiltzea ez du baimentzen du.
                 AllowOverride none
-                Beharrezkoa den IPa sartzeko ahal izateko
+                # Beharrezkoa den IPa sartzeko ahal izateko
                 Require ip 192.168.202.136
         </Directory>
 </VirtualHost>```
