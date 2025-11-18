@@ -40,12 +40,12 @@ Habilita y guarda el log del las subidas y descargas. <br>
 Encarcelar los usuarios locales en sus ramas para evitar problemas de seguridad. <br>
 **`chroot_local_user=YES`**
 
-Esta directiva permite escribir dentro del chroot
+Esta directiva permite escribir dentro del chroot. <br>
 **`allow_writeable_chroot=YES`**
 
-Especifica el certificado y la clave privada para usar cifrado SSL/TLS en FTP.
-**`rsa_cert_file=/etc/ssl/private/ftp/vsftpd.pem`**
+Especifica el certificado y la clave privada para usar cifrado SSL/TLS en FTP. <br>
+**`rsa_cert_file=/etc/ssl/private/ftp/vsftpd.pem`** <br>
 **`rsa_private_key_file=/etc/ssl/private/ftp/vsftpd.pem`**
 
-Activa FTP seguro (FTPS). Con esto las contraseñas y datos viajan cifrados.
+Activa FTP seguro (FTPS). Con esto las contraseñas y datos viajan cifrados. <br>
 **`ssl_enable=YES`**
