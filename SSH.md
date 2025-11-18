@@ -1,4 +1,4 @@
-## Instalacion de SSH
+## SSH instalazioa
 
 sudo apt install openssh-server
 
@@ -7,26 +7,26 @@ sudo apt install openssh-server
 
 ## sshd_config Konfigurazioa
 ### Autentificación
-Denegar la conexion SSH al usuario frontuser.<br>
+Ukatu SSH konexioa frontuser erabiltzaileari.<br>
 **`DenyUsers frontuser`**
 
-Prohibir el inicio de sesion al root<br>
+Debekatu root saioa hastea.<br>
 **`PermitRootLogin no`**
 
-Un maximo de 2 sesiones al mismo tiempo. <br>
+Gehienez 2 saio aldi berean. <br>
 **`MaxSessions 2`**
 
-Permitir autentificacion por claves. <br>
+Gakoen bidezko autentifikazioa baimendu. <br>
 **`PubkeyAuthentication yes`**
 
-Ruta de la clave del SSH. <br>
+SSH gakoaren ruta. <br>
 **`AuthorizedKeysFile ./ssh/autorized_keys .ssh/authorized_keys2`**
 
-Prohibir la autentificacion por contraseña. <br>
+Debekatu pasahitzaren bidezko autentifikazioa. <br>
 **`PasswordAuthentication no`**
 
-Cortar conexion ssh tras 5 minutos de inactividad. <br>
+Deskonektatu SSH 5 minutu inaktibo egon ondoren. <br>
 **`ClientAliveInterval 300`**
 
-Si a los 5 minutos hay inactividad, la conexion se corta porque solo tiene una oportunidad. <br>
+5 minutuz jarduerarik ez badago, konexioa moztu egiten da, aukera bakarra duelako. <br>
 **`ClientAliveCountMax 1`**
