@@ -8,28 +8,39 @@
 `sudo nano /etc/apache2/apache2.conf`
 
 ## frontend.conf Konfigurazioa (Web orri publikoa)
-Aquellas conexiones que se conecten desde HTTP seran redirigidos a la version HTTPS. <br>
-`<VirtualHost *:80>` <br>
-        ServerName www.talde4.edu <br>
-        Redirect permanent / https://www.talde4.edu/ <br>
-</VirtualHost> <br>
-<VirtualHost *:443> <br>
-        ServerName www.talde4.edu <br>
-        DocumentRoot /var/www/E1T4_Front <br>
+```
+# Aquellas conexiones que se conecten desde HTTP seran redirigidos a la version HTTPS.
+<VirtualHost *:80> 
+        ServerName www.talde4.edu 
+        Redirect permanent / https://www.talde4.edu/ 
+</VirtualHost>
+# Las conexiones del puerto 80 seran redirigidos al HTTPS
+<VirtualHost *:443>
+        # Web orrian sartzeko alias/dominioa
+        ServerName www.talde4.edu
+        # Web orrian dagoen direktorioa
+        DocumentRoot /var/www/E1T4_Front
 
-        SSLEngine on <br>
-        SSLCertificateFile /etc/ssl/private/talde4/talde4.crt <br>
-        SSLCertificateKeyFile /etc/ssl/private/talde4/talde4.key <br>
+        # Activa el cifrado SSL/TLS para este sitio
+        SSLEngine on
+        # Ruta del certificado público
+        SSLCertificateFile /etc/ssl/private/talde4/talde4.crt
+        # Ruta de la clave privada asociada al certificado
+        SSLCertificateKeyFile /etc/ssl/private/talde4/talde4.key
 
-        ErrorLog ${APACHE_LOG_DIR}/talde4-error.log <br>
-        CustomLog ${APACHE_LOG_DIR}/talde4-access.log combined <br>
+        # Archivo donde se guardarán errores del sitio
+        ErrorLog ${APACHE_LOG_DIR}/talde4-error.log
+        # Archivo donde se registran las peticiones de acceso
+        CustomLog ${APACHE_LOG_DIR}/talde4-access.log combined
 
+        # Reglas aplicadas a la carpeta del sitio web 
+        <Directory /var/www/E1T4_Front>
+                # Indexes → muestra el listado de archivos si no hay index.html
+                # FollowSymLinks → permite seguir enlaces simbólicos dentro del directorio
+                Options Indexes FollowSymLinks
+                AllowOverride all
+                Require all granted
+        </Directory>
 
-        <Directory /var/www/E1T4_Front> <br>
-                Options Indexes FollowSymLinks <br>
-                AllowOverride all <br>
-                Require all granted <br>
-        </Directory> <br><br>
-
-        DirectoryIndex index.html index.php<br>
+        DirectoryIndex index.html index.php
 </VirtualHost>
