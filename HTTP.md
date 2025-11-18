@@ -1,7 +1,7 @@
 ## HTTP instalatu
 `sudo apt install apache2`
 
-## Comando para editar el fichero que prohibe el uso FTP a los usuarios.
+## Erabiltzaileek FTP erabiltzea debekatzen duen fitxategia editatzeko komandoa.
 `sudo nano /etc/ftpusers`
 
 ## apache konfiguratzeko komandoa
@@ -9,34 +9,34 @@
 
 ## frontend.conf Konfigurazioa (Web orri publikoa)
 ```
-# Aquellas conexiones que se conecten desde HTTP seran redirigidos a la version HTTPS.
+# HTTP bidez egindako konexioak HTTPS bertsiora birbideratuko dira.
 <VirtualHost *:80> 
         ServerName www.talde4.edu 
         Redirect permanent / https://www.talde4.edu/ 
 </VirtualHost>
-# Las conexiones del puerto 80 seran redirigidos al HTTPS
+# 80 portuan dauden konexioak HTTPSra birbideratuko dira.
 <VirtualHost *:443>
         # Web orrian sartzeko alias/dominioa
         ServerName www.talde4.edu
         # Web orrian dagoen direktorioa
         DocumentRoot /var/www/E1T4_Front
 
-        # Activa el cifrado SSL/TLS para este sitio
+        # Gaitu SSL/TLS enkriptatzea gune honetarako.
         SSLEngine on
-        # Ruta del certificado público
+        # Ziurtagiri publikoaren bidea.
         SSLCertificateFile /etc/ssl/private/talde4/talde4.crt
-        # Ruta de la clave privada asociada al certificado
+        # Ziurtagiriarekin lotutako gako pribatuaren bidea.
         SSLCertificateKeyFile /etc/ssl/private/talde4/talde4.key
 
-        # Archivo donde se guardarán errores del sitio
+        # Guneko erroreak gordeko diren fitxategia.
         ErrorLog ${APACHE_LOG_DIR}/talde4-error.log
-        # Archivo donde se registran las peticiones de acceso
+        # Sarbide-eskaerak erregistratzen diren fitxategia.
         CustomLog ${APACHE_LOG_DIR}/talde4-access.log combined
 
-        # Reglas aplicadas a la carpeta del sitio web 
+        # Webguneko karpetan aplikatutako arauak.
         <Directory /var/www/E1T4_Front>
-                # Indexes → muestra el listado de archivos si no hay index.html
-                # FollowSymLinks → permite seguir enlaces simbólicos dentro del directorio
+                # Indizea: fitxategien zerrenda erakusten du index.html fitxategirik ez badago.
+                # FollowSymLinks: direktorio barruko esteka sinbolikoak jarraitzeko aukera ematen dizu.
                 Options Indexes FollowSymLinks
 
                 # Permite usar .htaccess dentro del proyecto
