@@ -21,13 +21,13 @@ Konexio anonimoa ahalbidetzen du. <br>
 Tokiko erabiltzaileei saioa hasteko aukera ematen die. <br>
 `local_enable=YES`
 
-Tokiko erabiltzaileei fitxategietan/karpetetan aldaketak egiteko baimena ematen die. <br>
+Erabiltzaileei fitxategietan/karpetetan aldaketak egiteko baimena ematen die. <br>
 `write_enable=YES`
 
 Erabiltzaile anonimoei fitxategiak igotzea debekatzen die, eduki gaiztoa izan baitezakete. <br>
-`anon_upload_enable=NO` <br><br>
+`anon_upload_enable=YES` <br><br>
 Ez dio erabiltzaile anonimoari direktorioak sortu edo aldatzeko aukerarik ematen. <br>
-`anon_mkdir_write_enable=NO` <br>
+`anon_mkdir_write_enable=YES` <br>
 `anon_other_write_enable=NO` <br>
 
 Erabiltzaile anonimoa konektatuko den eta kaiolatuta egongo den karpeta. <br>
