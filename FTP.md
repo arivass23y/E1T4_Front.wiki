@@ -1,4 +1,4 @@
-## FTP instalatu
+## - FTP instalatu
 `sudo apt install vsftpd`
 
 ## Erabiltzaileek FTP erabiltzea debekatzen duen fitxategia editatzeko komandoa.
