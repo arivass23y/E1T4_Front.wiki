@@ -1,16 +1,16 @@
-## - FTP instalatu
+- ## FTP instalatu
 `sudo apt install vsftpd`
 
-## Erabiltzaileek FTP erabiltzea debekatzen duen fitxategia editatzeko komandoa.
+- ## Erabiltzaileek FTP erabiltzea debekatzen duen fitxategia editatzeko komandoa.
 `sudo nano /etc/ftpusers`
 
-## /etc/ftpusers fitxategiaren edukia
+- ## /etc/ftpusers fitxategiaren edukia
 frontuser
 
-## sshd_config konfiguratzeko komandoa
+- ## sshd_config konfiguratzeko komandoa
 `sudo nano /etc/vsftpd.conf`
 
-## sshd_config Konfigurazioa
+- ## sshd_config Konfigurazioa
 ### Autentifikazioa
 Zuzentarau honek IPv6-n entzutea gaitzen du. <br>
 `listen_ipv6=YES`
