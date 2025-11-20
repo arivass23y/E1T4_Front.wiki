@@ -47,6 +47,13 @@
                 Require all granted
         </Directory>
 
+        Alias /E1T4_Back /var/www/E1T4_Back
+        <Directory /var/www/E1T4_Back>
+                Options Indexes FollowSymLinks
+                AllowOverride All
+                Require all granted
+        </Directory>
+
         # Lehenengoz bilatuko dituzten fitxategiak.
         DirectoryIndex index.html index.php
 </VirtualHost>
