@@ -5,7 +5,7 @@
   `sudo nano /etc/ftpusers`
 
 ## /etc/ftpusers fitxategiaren edukia
-  frontuser
+  `frontuser`
 
 ## sshd_config konfiguratzeko komandoa 
   `sudo nano /etc/vsftpd.conf`
